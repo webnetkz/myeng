@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "name": "English Workspace",
+    "caption": "Static learning app"
+  },
+    "items": [
+        {
+            "id": "home",
+            "label": "Home",
+            "href": "/index.html",
+            "description": "Start page"
+        },
+        {
+            "id": "lessons",
+            "label": "Lessons",
+            "href": "/lessons/index.html",
+            "description": "Grammar and guided study"
+        },
+        {
+            "id": "tests",
+            "label": "Tests",
+            "href": "/tests/index.html",
+            "description": "Checks and drills"
+        }
+    ]
+}

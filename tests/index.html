@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tests • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+            <span>Static learning app</span>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../lessons/index.html">Lessons</a>
+          <a class="nav-link is-active" href="./index.html">Tests</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Tests navigation">
+          <p class="sidebar-group-title">Tests Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link" href="./question-answer-negative.html">
+              <span>Question, Answer, Negative</span>
+              <span class="sidebar-order">01</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Tests workspace</span>
+              <h1 class="page-title">Tests</h1>
+              <p class="page-subtitle">
+                Здесь находятся отдельные страницы тестов. Каждый тест можно открыть как самостоятельную страницу с собственным URL и левым меню.
+              </p>
+            </section>
+
+            <section class="content-stack">
+              <div class="feature-grid">
+                <a class="feature-card" href="./question-answer-negative.html">
+                  <span class="feature-card-label">Test 01</span>
+                  <strong>Question, Answer, Negative</strong>
+                  <p>Тест по первому уроку «Полиглот: Английский за 16 часов» Дмитрия Петрова.</p>
+                </a>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

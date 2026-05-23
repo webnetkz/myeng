@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question, Answer, Negative • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+            <span>Static learning app</span>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../lessons/index.html">Lessons</a>
+          <a class="nav-link is-active" href="./index.html">Tests</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Tests navigation">
+          <p class="sidebar-group-title">Tests Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link is-active" href="./question-answer-negative.html">
+              <span>Question, Answer, Negative</span>
+              <span class="sidebar-order">01</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Tests workspace</span>
+              <h1 class="page-title">Question, Answer, Negative</h1>
+              <p class="page-subtitle">
+                На экране появляется фраза на русском. Введи английский вариант по базовой схеме первого урока: вопрос, утверждение или отрицание.
+              </p>
+              <div class="hero-meta">
+                <span class="chip">Тест по 1 уроку «Полиглот: Английский за 16 часов» Дмитрия Петрова.</span>
+                <span class="chip" id="quiz-progress-chip">Вопрос 1 из 10</span>
+                <span class="chip" id="quiz-score-chip">Верно: 0</span>
+              </div>
+            </section>
+
+            <section class="content-stack">
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Правила проверки</h2>
+                  <ul class="card-list">
+                    <li>После do, does, did и will смысловой глагол остается в базовой форме.</li>
+                    <li>Для отрицаний принимаются и полные, и сокращенные формы: do not / don't, does not / doesn't, will not / won't.</li>
+                    <li>Проверка не чувствительна к регистру и спокойно воспринимает обычный апостроф, типографский апостроф и обратную кавычку.</li>
+                  </ul>
+                </article>
+
+                <article class="panel">
+                  <h2>Индикаторы</h2>
+                  <div class="quiz-indicators" id="quiz-indicators">
+                    <span class="quiz-indicator idle">01</span>
+                    <span class="quiz-indicator idle">02</span>
+                    <span class="quiz-indicator idle">03</span>
+                    <span class="quiz-indicator idle">04</span>
+                    <span class="quiz-indicator idle">05</span>
+                    <span class="quiz-indicator idle">06</span>
+                    <span class="quiz-indicator idle">07</span>
+                    <span class="quiz-indicator idle">08</span>
+                    <span class="quiz-indicator idle">09</span>
+                    <span class="quiz-indicator idle">10</span>
+                  </div>
+                  <p class="quiz-note">Зеленый означает правильный ответ, красный означает ошибку. Серый цвет показывает вопросы без проверки.</p>
+                </article>
+              </div>
+
+              <article class="panel quiz-panel">
+                <div class="quiz-header">
+                  <div>
+                    <span class="quiz-step" id="quiz-step">Question 1</span>
+                    <h2 id="quiz-prompt">Я люблю.</h2>
+                  </div>
+                  <button class="quiz-secondary-button" type="button" id="quiz-reset">Сбросить тест</button>
+                </div>
+
+                <form class="quiz-form" id="quiz-form" novalidate>
+                  <label class="quiz-label" for="quiz-answer">Введите ответ на английском</label>
+                  <input
+                    id="quiz-answer"
+                    class="quiz-input"
+                    type="text"
+                    name="answer"
+                    autocomplete="off"
+                    placeholder="Например: She doesn't love"
+                  />
+                  <div class="quiz-actions">
+                    <button class="quiz-primary-button" type="submit">Проверить</button>
+                    <button class="quiz-secondary-button" type="button" id="quiz-next">Следующий вопрос</button>
+                  </div>
+                </form>
+
+                <div class="quiz-feedback" id="quiz-feedback">
+                  Допускаются полные и сокращенные формы, например do not / don't.
+                </div>
+              </article>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="../assets/scripts/quiz.js"></script>
+  </body>
+</html>

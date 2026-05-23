@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="./assets/styles/tokens.css" />
+    <link rel="stylesheet" href="./assets/styles/base.css" />
+    <link rel="stylesheet" href="./assets/styles/layout.css" />
+    <link rel="stylesheet" href="./assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link is-active" href="./index.html">Home</a>
+          <a class="nav-link" href="./lessons/index.html">Lessons</a>
+          <a class="nav-link" href="./tests/index.html">Tests</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar is-hidden" aria-hidden="true"></aside>
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">English workspace</span>
+              <h1 class="page-title">Изучение английского в понятной структуре</h1>
+            </section>
+
+            <section class="content-stack">
+              <div class="feature-grid">
+                <a class="feature-card" href="./lessons/index.html">
+                  <span class="feature-card-label">Lessons</span>
+                  <strong>Grammar and guided study</strong>
+                  <p>Конспекты уроков, таблицы, местоимения, глаголы и учебные схемы.</p>
+                </a>
+
+                <a class="feature-card" href="./tests/index.html">
+                  <span class="feature-card-label">Tests</span>
+                  <strong>Checks and drills</strong>
+                  <p>Интерактивные задания с проверкой ответа и индикаторами результата.</p>
+                </a>
+              </div>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Lessons</h2>
+                  <p>Раздел с теорией, таблицами, местоимениями, глаголами и структурированными конспектами уроков.</p>
+                </article>
+
+                <article class="panel">
+                  <h2>Tests</h2>
+                  <p>Раздел с интерактивными проверками, где можно вводить ответы на английском и сразу видеть результат.</p>
+                </article>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

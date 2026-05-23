@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First lesson • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+            <span>Static learning app</span>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link is-active" href="./index.html">Lessons</a>
+          <a class="nav-link" href="../tests/index.html">Tests</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Lessons navigation">
+          <p class="sidebar-group-title">Lessons Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link is-active" href="./first-lesson.html">
+              <span>First lesson</span>
+              <span class="sidebar-order">01</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Lesson workspace</span>
+              <h1 class="page-title">First lesson</h1>
+              <p class="page-subtitle">
+                В первом уроке акцент сделан на базовой схеме английского глагола: настоящее, прошедшее и будущее время, а также вопросительная и отрицательная формы. Идея урока не в том, чтобы выучить много правил сразу, а в том, чтобы довести одну компактную схему до автоматизма.
+              </p>
+              <div class="hero-meta">
+                <span class="chip">Адаптировано по материалам 1 урока курса «Полиглот: Английский за 16 часов» Дмитрия Петрова.</span>
+              </div>
+            </section>
+
+            <section class="content-stack">
+              <div class="grid-3">
+                <article class="metric-card">
+                  <strong>3</strong>
+                  <span>времени сразу: present, past, future</span>
+                </article>
+                <article class="metric-card">
+                  <strong>3</strong>
+                  <span>формы высказывания: question, statement, negative</span>
+                </article>
+                <article class="metric-card">
+                  <strong>10</strong>
+                  <span>опорных глаголов для ежедневной тренировки</span>
+                </article>
+              </div>
+
+              <article class="panel">
+                <h2>Идея урока</h2>
+                <ul class="card-list">
+                  <li>Осваиваем не разрозненные фразы, а одну базовую формулу, которая работает с разными глаголами.</li>
+                  <li>Смотрим на три времени одновременно, чтобы видеть всю конструкцию целиком, а не учить ее кусками.</li>
+                  <li>Сначала важна беглость и отсутствие страха, потом шлифуется точность.</li>
+                </ul>
+              </article>
+
+              <article class="panel">
+                <h2>Базовая таблица</h2>
+                <p>Базовая таблица по модели love</p>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Время</th>
+                        <th>Вопрос</th>
+                        <th>Утверждение</th>
+                        <th>Отрицание</th>
+                        <th>Ключ</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Present Simple</td>
+                        <td>Do I / you / we / they love? Does he / she love?</td>
+                        <td>I love. He loves.</td>
+                        <td>I don't love. He doesn't love.</td>
+                        <td>Для he / she в утверждении добавляется -s.</td>
+                      </tr>
+                      <tr>
+                        <td>Past Simple</td>
+                        <td>Did I / you / we / they / he / she love?</td>
+                        <td>I loved. He loved.</td>
+                        <td>I didn't love. He didn't love.</td>
+                        <td>После did глагол снова стоит в базовой форме.</td>
+                      </tr>
+                      <tr>
+                        <td>Future Simple</td>
+                        <td>Will I / you / we / they / he / she love?</td>
+                        <td>I will love. He will love.</td>
+                        <td>I will not love. He will not love.</td>
+                        <td>Will работает одинаково со всеми местоимениями.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Местоимения</h2>
+                  <p>Это базовые формы, на которых строится вся схема глагола в первом уроке.</p>
+                  <div class="pronoun-grid">
+                    <article class="pronoun-card"><strong>I</strong><span>я</span><small>говорящий о себе</small></article>
+                    <article class="pronoun-card"><strong>you</strong><span>ты / вы</span><small>одна форма для singular и plural</small></article>
+                    <article class="pronoun-card"><strong>we</strong><span>мы</span><small>группа вместе с говорящим</small></article>
+                    <article class="pronoun-card"><strong>they</strong><span>они</span><small>люди или предметы во множественном числе</small></article>
+                    <article class="pronoun-card"><strong>he</strong><span>он</span><small>для него в Present Simple появляется -s</small></article>
+                    <article class="pronoun-card"><strong>she</strong><span>она</span><small>для нее в Present Simple появляется -s</small></article>
+                    <article class="pronoun-card"><strong>it</strong><span>это / оно</span><small>полезно для предметов, животных и явлений</small></article>
+                  </div>
+                </article>
+
+                <article class="panel">
+                  <h2>Ключевые правила</h2>
+                  <ul class="card-list">
+                    <li>В Present Simple форма глагола почти не меняется: для he и she в утверждении добавляется -s.</li>
+                    <li>В Past Simple для правильных глаголов используется форма на -ed, а у неправильных нужно запомнить вторую форму.</li>
+                    <li>В Future Simple перед смысловым глаголом ставится will.</li>
+                    <li>В отрицании используются don't, doesn't, didn't и will not.</li>
+                    <li>После do, does, did и will смысловой глагол всегда остается в базовой форме.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <article class="panel">
+                <h2>Глаголы из тренировки</h2>
+                <p>Ниже удобный набор глаголов, которые можно прогонять по таблице каждый день.</p>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Base</th>
+                        <th>Past</th>
+                        <th>Перевод</th>
+                        <th>Тип</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><span class="inline-code">love</span></td><td><span class="inline-code">loved</span></td><td>любить</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">live</span></td><td><span class="inline-code">lived</span></td><td>жить</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">work</span></td><td><span class="inline-code">worked</span></td><td>работать</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">open</span></td><td><span class="inline-code">opened</span></td><td>открывать</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">close</span></td><td><span class="inline-code">closed</span></td><td>закрывать</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">see</span></td><td><span class="inline-code">saw</span></td><td>видеть</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">come</span></td><td><span class="inline-code">came</span></td><td>приходить / приезжать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">give</span></td><td><span class="inline-code">gave</span></td><td>давать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">know</span></td><td><span class="inline-code">knew</span></td><td>знать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">think</span></td><td><span class="inline-code">thought</span></td><td>думать</td><td><span class="pill irregular">irregular</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Готовые шаблоны</h2>
+                  <ul class="card-list">
+                    <li>I live in the city. / Я живу в городе.</li>
+                    <li>He doesn't work on Sunday. / Он не работает в воскресенье.</li>
+                    <li>Did they see it? / Они это видели?</li>
+                    <li>We will come tomorrow. / Мы придем завтра.</li>
+                    <li>She gave the answer. / Она дала ответ.</li>
+                  </ul>
+                </article>
+
+                <article class="panel">
+                  <h2>Как тренироваться</h2>
+                  <ul class="card-list">
+                    <li>Прогоняй один и тот же глагол по всем ячейкам таблицы: question, statement, negative.</li>
+                    <li>Меняй только местоимение: I, you, we, they, he, she.</li>
+                    <li>Смешивай правильные и неправильные глаголы, чтобы сразу видеть разницу в Past Simple.</li>
+                    <li>Строй короткие фразы о себе: where you live, what you like, what you did yesterday, what you will do tomorrow.</li>
+                  </ul>
+                </article>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
