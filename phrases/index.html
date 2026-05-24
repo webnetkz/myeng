@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phrases • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+
+      .phrases-table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+      }
+
+      .phrases-table th,
+      .phrases-table td {
+        padding: 14px 16px;
+        border: 1px solid #3c3c3c;
+        text-align: left;
+        vertical-align: top;
+        word-break: break-word;
+      }
+
+      .phrases-table th {
+        color: #f3f3f3;
+        background: rgba(255, 255, 255, 0.03);
+      }
+
+      .phrases-table td:nth-child(2) {
+        font-family: monospace !important;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+            <span>Static learning app</span>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../lessons/index.html">Lessons</a>
+          <a class="nav-link" href="../tests/index.html">Tests</a>
+          <a class="nav-link is-active" href="./index.html">Phrases</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Phrases navigation">
+          <p class="sidebar-group-title">Phrases Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link is-active" href="./index.html">
+              <span>Simple phrases</span>
+              <span class="sidebar-order">01</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Phrases workspace</span>
+              <h1 class="page-title">Phrases</h1>
+              <p class="page-subtitle">
+                Здесь собраны короткие английские фразы в правильной форме с переводом на русский.
+              </p>
+            </section>
+
+            <section class="content-stack">
+              <article class="panel">
+                <table class="phrases-table">
+                  <thead>
+                    <tr>
+                      <th>Phrase</th>
+                      <th>Translation</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Easy choices, hard life. Hard choices, easy life.</td>
+                      <td>Легкий выбор — трудная жизнь. Трудный выбор — легкая жизнь.</td>
+                    </tr>
+                    <tr>
+                      <td>Fake it till you make it.</td>
+                      <td>Делай вид, пока не получится.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </article>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

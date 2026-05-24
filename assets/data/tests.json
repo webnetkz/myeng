@@ -65,6 +65,71 @@
           "answers": ["i do not think", "i don't think"]
         }
       ]
+    },
+    {
+      "id": "pronouns-questions-prepositions",
+      "order": 2,
+      "title": "Pronouns, Questions, Prepositions",
+      "href": "/tests/pronouns-questions-prepositions.html",
+      "subtitle": "Тест по 2 уроку «Полиглот: Английский за 16 часов» Дмитрия Петрова.",
+      "description": "На экране появляется фраза на русском. Введи английский вариант по темам второго урока: объектные местоимения, вопросительные слова, предлоги и короткие диалоги вопрос-ответ.",
+      "rules": [
+        "Проверяются формы объектных местоимений: me, you, him, her, us, them.",
+        "Вопросительные слова ставятся перед схемой вопроса: where do you live, when did he go, why do you think.",
+        "Проверка не чувствительна к регистру, игнорирует знаки препинания и принимает сокращенные формы."
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Я знаю тебя.",
+          "answers": ["i know you"]
+        },
+        {
+          "id": 2,
+          "prompt": "Она видела меня?",
+          "answers": ["did she see me"]
+        },
+        {
+          "id": 3,
+          "prompt": "Мы поможем ему.",
+          "answers": ["we will help him"]
+        },
+        {
+          "id": 4,
+          "prompt": "Они не знали нас.",
+          "answers": ["they did not know us", "they didn't know us"]
+        },
+        {
+          "id": 5,
+          "prompt": "Где ты живешь?",
+          "answers": ["where do you live"]
+        },
+        {
+          "id": 6,
+          "prompt": "Когда она пошла туда?",
+          "answers": ["when did she go there"]
+        },
+        {
+          "id": 7,
+          "prompt": "Почему ты так думаешь?",
+          "answers": ["why do you think"]
+        },
+        {
+          "id": 8,
+          "prompt": "Я приду к тебе.",
+          "answers": ["i will come to you"]
+        },
+        {
+          "id": 9,
+          "prompt": "Они работают в Москве.",
+          "answers": ["they work in moscow"]
+        },
+        {
+          "id": 10,
+          "prompt": "Ты возьмешь это у него?",
+          "answers": ["will you take it from him"]
+        }
+      ]
     }
   ]
 }

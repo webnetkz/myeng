@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Second lesson • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+            <span>Static learning app</span>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link is-active" href="./index.html">Lessons</a>
+          <a class="nav-link" href="../tests/index.html">Tests</a>
+          <a class="nav-link" href="../phrases/index.html">Phrases</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Lessons navigation">
+          <p class="sidebar-group-title">Lessons Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link" href="./first-lesson.html">
+              <span>First lesson</span>
+              <span class="sidebar-order">01</span>
+            </a>
+            <a class="sidebar-link is-active" href="./second-lesson.html">
+              <span>Second lesson</span>
+              <span class="sidebar-order">02</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Lesson workspace</span>
+              <h1 class="page-title">Second lesson</h1>
+              <p class="page-subtitle">
+                Во втором уроке базовая схема глагола из первого занятия расширяется новыми блоками: объектными местоимениями, вопросительными словами, предлогами направления и небольшим набором разговорных слов. Главная цель урока — перейти от отдельных фраз к короткому диалогу вопрос-ответ.
+              </p>
+              <div class="hero-meta">
+                <span class="chip">Адаптировано по материалам 2 урока курса «Полиглот: Английский за 16 часов» Дмитрия Петрова.</span>
+              </div>
+            </section>
+
+            <section class="content-stack">
+              <div class="grid-3">
+                <article class="metric-card">
+                  <strong>6</strong>
+                  <span>объектных местоимений: me, you, him, her, us, them</span>
+                </article>
+                <article class="metric-card">
+                  <strong>6</strong>
+                  <span>вопросительных слов: what, who, where, when, why, how</span>
+                </article>
+                <article class="metric-card">
+                  <strong>3</strong>
+                  <span>ключевых предлога: in, to, from</span>
+                </article>
+              </div>
+
+              <article class="panel">
+                <h2>Идея урока</h2>
+                <ul class="card-list">
+                  <li>К схеме глагола из первого урока добавляем слова, которые позволяют говорить не только «я вижу», но и «я вижу тебя», «когда ты увидишь ее», «почему он знает нас».</li>
+                  <li>Вопросительные слова запускают диалог: теперь можно строить не только утверждения, но и полноценные вопросы с автоматической схемой do / does / did / will.</li>
+                  <li>Предлоги и слова-связки делают речь живее и помогают говорить без лишнего напряжения.</li>
+                </ul>
+              </article>
+
+              <article class="panel">
+                <h2>Базовая схема урока</h2>
+                <p>Как расширяется формула первого урока</p>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Блок</th>
+                        <th>Что добавляем</th>
+                        <th>Пример</th>
+                        <th>Ключ</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Object pronouns</td>
+                        <td>me, you, him, her, us, them</td>
+                        <td>I know him. She saw me.</td>
+                        <td>После глагола ставим форму «кого? кому?».</td>
+                      </tr>
+                      <tr>
+                        <td>Question words</td>
+                        <td>what, who, where, when, why, how</td>
+                        <td>Where do you live? When did she go?</td>
+                        <td>Вопросительное слово ставится перед основной схемой вопроса.</td>
+                      </tr>
+                      <tr>
+                        <td>Prepositions</td>
+                        <td>in, to, from</td>
+                        <td>He lives in Moscow. I will come to you.</td>
+                        <td>Предлоги связывают действие с местом и направлением.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Местоимения</h2>
+                  <p>Во втором уроке важно различать, кто выполняет действие и на кого оно направлено.</p>
+                  <div class="table-wrap">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Кто?</th>
+                          <th>Кого? Кому?</th>
+                          <th>Пример</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>I</td><td>me</td><td>She saw me.</td></tr>
+                        <tr><td>you</td><td>you</td><td>I know you.</td></tr>
+                        <tr><td>he</td><td>him</td><td>We will help him.</td></tr>
+                        <tr><td>she</td><td>her</td><td>Did you see her?</td></tr>
+                        <tr><td>we</td><td>us</td><td>They know us.</td></tr>
+                        <tr><td>they</td><td>them</td><td>I will answer them.</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </article>
+
+                <article class="panel">
+                  <h2>Вопросительные слова</h2>
+                  <ul class="card-list">
+                    <li><span class="inline-code">what</span> — что? какой?</li>
+                    <li><span class="inline-code">who</span> — кто?</li>
+                    <li><span class="inline-code">where</span> — где? куда?</li>
+                    <li><span class="inline-code">when</span> — когда?</li>
+                    <li><span class="inline-code">why</span> — почему? зачем?</li>
+                    <li><span class="inline-code">how</span> — как? каким образом?</li>
+                  </ul>
+                </article>
+              </div>
+
+              <article class="panel">
+                <h2>Предлоги и слова-связки</h2>
+                <div class="grid-2">
+                  <div>
+                    <ul class="card-list">
+                      <li><span class="inline-code">in</span> — в, внутри, в пределах места</li>
+                      <li><span class="inline-code">to</span> — к, в направлении чего-то или кого-то</li>
+                      <li><span class="inline-code">from</span> — от, из, откуда</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <ul class="card-list">
+                      <li><span class="inline-code">well</span> — ну…</li>
+                      <li><span class="inline-code">you know</span> — вы знаете</li>
+                      <li><span class="inline-code">I mean</span> — я имею в виду</li>
+                      <li><span class="inline-code">sort of</span> — типа того</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <article class="panel">
+                <h2>Популярные глаголы урока</h2>
+                <p>Эти глаголы хорошо подходят для тренировки расширенных фраз с местоимениями и вопросительными словами.</p>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Base</th>
+                        <th>Past</th>
+                        <th>Перевод</th>
+                        <th>Тип</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><span class="inline-code">ask</span></td><td><span class="inline-code">asked</span></td><td>спрашивать, просить</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">answer</span></td><td><span class="inline-code">answered</span></td><td>отвечать</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">go</span></td><td><span class="inline-code">went</span></td><td>идти, ехать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">help</span></td><td><span class="inline-code">helped</span></td><td>помогать</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">hope</span></td><td><span class="inline-code">hoped</span></td><td>надеяться</td><td><span class="pill regular">regular</span></td></tr>
+                      <tr><td><span class="inline-code">know</span></td><td><span class="inline-code">knew</span></td><td>знать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">see</span></td><td><span class="inline-code">saw</span></td><td>видеть</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">speak</span></td><td><span class="inline-code">spoke</span></td><td>говорить</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">take</span></td><td><span class="inline-code">took</span></td><td>брать</td><td><span class="pill irregular">irregular</span></td></tr>
+                      <tr><td><span class="inline-code">travel</span></td><td><span class="inline-code">traveled</span></td><td>путешествовать</td><td><span class="pill regular">regular</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Готовые шаблоны</h2>
+                  <ul class="card-list">
+                    <li>I know you. / Я тебя знаю.</li>
+                    <li>She didn't know him. / Она не знала его.</li>
+                    <li>Where do you live? / Где ты живешь?</li>
+                    <li>When will you see her? / Когда ты увидишь ее?</li>
+                    <li>I will come to you. / Я приду к тебе.</li>
+                    <li>They work in Moscow. / Они работают в Москве.</li>
+                  </ul>
+                </article>
+
+                <article class="panel">
+                  <h2>Как тренироваться</h2>
+                  <ul class="card-list">
+                    <li>Бери один глагол и меняй только местоимения: I know him, she knows me, they will know us.</li>
+                    <li>Добавляй вопросительные слова перед уже знакомой схемой: Where do you work? When did he go? Why do they travel?</li>
+                    <li>Отрабатывай предлоги в коротких ответах: in Moscow, to London, from home.</li>
+                    <li>Собирай мини-диалоги: question — answer — negative. Например: Where do you live? I live in Almaty. I don't live in London.</li>
+                  </ul>
+                </article>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

@@ -29,6 +29,7 @@
           <a class="nav-link" href="../index.html">Home</a>
           <a class="nav-link" href="../lessons/index.html">Lessons</a>
           <a class="nav-link is-active" href="./index.html">Tests</a>
+          <a class="nav-link" href="../phrases/index.html">Phrases</a>
         </nav>
       </header>
 
@@ -39,6 +40,10 @@
             <a class="sidebar-link is-active" href="./question-answer-negative.html">
               <span>Question, Answer, Negative</span>
               <span class="sidebar-order">01</span>
+            </a>
+            <a class="sidebar-link" href="./pronouns-questions-prepositions.html">
+              <span>Pronouns, Questions, Prepositions</span>
+              <span class="sidebar-order">02</span>
             </a>
           </div>
         </aside>
@@ -122,6 +127,22 @@
       </div>
     </div>
 
+    <script>
+      window.quizConfig = {
+        questions: [
+          { prompt: "Я люблю.", answers: ["i love"] },
+          { prompt: "Он любит?", answers: ["does he love"] },
+          { prompt: "Она не любит.", answers: ["she does not love", "she doesn't love"] },
+          { prompt: "Мы жили.", answers: ["we lived"] },
+          { prompt: "Они не работали.", answers: ["they did not work", "they didn't work"] },
+          { prompt: "Ты увидел это?", answers: ["did you see it"] },
+          { prompt: "Она откроет дверь.", answers: ["she will open the door"] },
+          { prompt: "Мы не придем завтра.", answers: ["we will not come tomorrow", "we won't come tomorrow"] },
+          { prompt: "Он знает?", answers: ["does he know"] },
+          { prompt: "Я не думаю.", answers: ["i do not think", "i don't think"] }
+        ]
+      };
+    </script>
     <script src="../assets/scripts/quiz.js"></script>
   </body>
 </html>

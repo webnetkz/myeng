@@ -21,6 +21,12 @@
             "label": "Tests",
             "href": "/tests/index.html",
             "description": "Checks and drills"
+        },
+        {
+            "id": "phrases",
+            "label": "Phrases",
+            "href": "/phrases/index.html",
+            "description": "Useful expressions"
         }
     ]
 }

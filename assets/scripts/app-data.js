@@ -21,6 +21,12 @@ export const navigation = {
       label: "Tests",
       href: "tests/index.html",
       description: "Checks and drills"
+    },
+    {
+      id: "phrases",
+      label: "Phrases",
+      href: "phrases/index.html",
+      description: "Useful expressions"
     }
   ]
 };
@@ -141,6 +147,100 @@ export const lessons = {
           url: "https://homeenglish.ru/poliglot1.htm"
         }
       ]
+    },
+    {
+      id: "second-lesson",
+      order: 2,
+      title: "Second lesson",
+      href: "lessons/second-lesson.html",
+      origin: "Адаптировано по материалам 2 урока курса «Полиглот: Английский за 16 часов» Дмитрия Петрова.",
+      overview:
+        "Во втором уроке базовая схема глагола расширяется объектными местоимениями, вопросительными словами, предлогами и разговорными словами-связками. Главная цель урока — перейти от отдельных фраз к короткому диалогу вопрос-ответ.",
+      stats: [
+        {
+          value: "6",
+          label: "объектных местоимений: me, you, him, her, us, them"
+        },
+        {
+          value: "6",
+          label: "вопросительных слов: what, who, where, when, why, how"
+        },
+        {
+          value: "3",
+          label: "ключевых предлога: in, to, from"
+        }
+      ],
+      method: [
+        "К схеме глагола из первого урока добавляем слова, которые позволяют строить более развернутые фразы.",
+        "Вопросительные слова запускают диалог и помогают формулировать вопрос-ответ по уже знакомой модели.",
+        "Предлоги и слова-связки делают речь гибче и снимают напряжение в разговоре."
+      ],
+      rules: [
+        "После вопросительного слова сохраняется обычная схема вопроса: Where do you live? When did he go?",
+        "Object pronouns ставятся после глагола: I know him, She saw me, We will help them.",
+        "Предлог to используется для направления, in — для местоположения, from — для исходной точки.",
+        "После do, does, did и will основной глагол остается в базовой форме.",
+        "What в английском может означать и «что?», и «какой?» в зависимости от контекста."
+      ],
+      table: {
+        caption: "Как расширяется схема первого урока",
+        columns: ["Блок", "Что добавляем", "Пример", "Ключ"],
+        rows: [
+          [
+            "Object pronouns",
+            "me, you, him, her, us, them",
+            "I know him. She saw me.",
+            "После глагола ставим форму «кого? кому?»."
+          ],
+          [
+            "Question words",
+            "what, who, where, when, why, how",
+            "Where do you live? When did she go?",
+            "Вопросительное слово ставится перед основной схемой вопроса."
+          ],
+          [
+            "Prepositions",
+            "in, to, from",
+            "He lives in Moscow. I will come to you.",
+            "Предлоги связывают действие с местом и направлением."
+          ]
+        ]
+      },
+      pronouns: [
+        { en: "I → me", ru: "я → меня / мне", note: "She saw me." },
+        { en: "you → you", ru: "ты / вы → тебя / тебе", note: "I know you." },
+        { en: "he → him", ru: "он → его / ему", note: "We will help him." },
+        { en: "she → her", ru: "она → её / ей", note: "Did you see her?" },
+        { en: "we → us", ru: "мы → нас / нам", note: "They know us." },
+        { en: "they → them", ru: "они → их / им", note: "I will answer them." }
+      ],
+      verbs: [
+        { base: "ask", past: "asked", translation: "спрашивать, просить", type: "regular" },
+        { base: "answer", past: "answered", translation: "отвечать", type: "regular" },
+        { base: "go", past: "went", translation: "идти, ехать", type: "irregular" },
+        { base: "help", past: "helped", translation: "помогать", type: "regular" },
+        { base: "hope", past: "hoped", translation: "надеяться", type: "regular" },
+        { base: "know", past: "knew", translation: "знать", type: "irregular" },
+        { base: "see", past: "saw", translation: "видеть", type: "irregular" },
+        { base: "speak", past: "spoke", translation: "говорить", type: "irregular" },
+        { base: "take", past: "took", translation: "брать", type: "irregular" },
+        { base: "travel", past: "traveled", translation: "путешествовать", type: "regular" }
+      ],
+      patterns: [
+        "I know you. / Я тебя знаю.",
+        "She didn't know him. / Она не знала его.",
+        "Where do you live? / Где ты живешь?",
+        "When will you see her? / Когда ты увидишь ее?",
+        "I will come to you. / Я приду к тебе.",
+        "They work in Moscow. / Они работают в Москве."
+      ],
+      practice: [
+        "Бери один глагол и меняй только местоимения: I know him, she knows me, they will know us.",
+        "Добавляй вопросительные слова перед уже знакомой схемой: Where do you work? When did he go? Why do they travel?",
+        "Отрабатывай предлоги в коротких ответах: in Moscow, to London, from home.",
+        "Собирай мини-диалоги: question — answer — negative."
+      ],
+      sources: []
     }
   ]
 };
@@ -172,6 +272,32 @@ export const tests = {
         { id: 8, prompt: "Мы не придем завтра.", answers: ["we will not come tomorrow", "we won't come tomorrow"] },
         { id: 9, prompt: "Он знает?", answers: ["does he know"] },
         { id: 10, prompt: "Я не думаю.", answers: ["i do not think", "i don't think"] }
+      ]
+    },
+    {
+      id: "pronouns-questions-prepositions",
+      order: 2,
+      title: "Pronouns, Questions, Prepositions",
+      href: "tests/pronouns-questions-prepositions.html",
+      subtitle: "Тест по 2 уроку «Полиглот: Английский за 16 часов» Дмитрия Петрова.",
+      description:
+        "На экране появляется фраза на русском. Введи английский вариант по темам второго урока: объектные местоимения, вопросительные слова, предлоги и короткие диалоги вопрос-ответ.",
+      rules: [
+        "Проверяются формы объектных местоимений: me, you, him, her, us, them.",
+        "Вопросительные слова ставятся перед схемой вопроса: where do you live, when did he go, why do you think.",
+        "Проверка не чувствительна к регистру, игнорирует знаки препинания и принимает сокращенные формы."
+      ],
+      questions: [
+        { id: 1, prompt: "Я знаю тебя.", answers: ["i know you"] },
+        { id: 2, prompt: "Она видела меня?", answers: ["did she see me"] },
+        { id: 3, prompt: "Мы поможем ему.", answers: ["we will help him"] },
+        { id: 4, prompt: "Они не знали нас.", answers: ["they did not know us", "they didn't know us"] },
+        { id: 5, prompt: "Где ты живешь?", answers: ["where do you live"] },
+        { id: 6, prompt: "Когда она пошла туда?", answers: ["when did she go there"] },
+        { id: 7, prompt: "Почему ты так думаешь?", answers: ["why do you think"] },
+        { id: 8, prompt: "Я приду к тебе.", answers: ["i will come to you"] },
+        { id: 9, prompt: "Они работают в Москве.", answers: ["they work in moscow"] },
+        { id: 10, prompt: "Ты возьмешь это у него?", answers: ["will you take it from him"] }
       ]
     }
   ]
