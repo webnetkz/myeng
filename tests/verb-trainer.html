@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verb Trainer • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../lessons/index.html">Lessons</a>
+          <a class="nav-link is-active" href="./index.html">Tests</a>
+          <a class="nav-link" href="../phrases/index.html">Phrases</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Tests navigation">
+          <p class="sidebar-group-title">Tests Explorer</p>
+          <div class="sidebar-list">
+            <a class="sidebar-link is-active" href="./verb-trainer.html">
+              <span>Verb Trainer</span>
+              <span class="sidebar-order">00</span>
+            </a>
+            <a class="sidebar-link" href="./question-answer-negative.html">
+              <span>Question, Answer, Negative</span>
+              <span class="sidebar-order">01</span>
+            </a>
+            <a class="sidebar-link" href="./pronouns-questions-prepositions.html">
+              <span>Pronouns, Questions, Prepositions</span>
+              <span class="sidebar-order">02</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Tests workspace</span>
+              <h1 class="page-title">Verb Trainer</h1>
+              <p class="page-subtitle">
+                Выбери глагол и пройди отдельную тренировку по его формам. Вопросы строятся по схеме первого урока: утверждение, вопрос, отрицание, прошедшее и будущее время.
+              </p>
+              <div class="hero-meta">
+                <span class="chip">Тренажер выбора глагола</span>
+                <span class="chip" id="quiz-progress-chip">Вопрос 1 из 10</span>
+                <span class="chip" id="quiz-score-chip">Верно: 0</span>
+              </div>
+            </section>
+
+            <section class="content-stack">
+              <article class="panel">
+                <h2>Выбор глагола</h2>
+                <p>Сначала выбери урок как группу глаголов, затем при необходимости включи только неправильные формы и после этого выбери конкретный глагол.</p>
+                <div class="grid-2">
+                  <div>
+                    <label class="quiz-label" for="lesson-select">Lesson group</label>
+                    <select id="lesson-select" class="quiz-input" aria-label="Choose a lesson">
+                      <option value="1">Lesson 1</option>
+                      <option value="2">Lesson 2</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="quiz-label" for="verb-select">Verb</label>
+                    <select id="verb-select" class="quiz-input" aria-label="Choose a verb"></select>
+                  </div>
+                </div>
+                <div class="quiz-actions">
+                  <label class="quiz-label" for="irregular-only">
+                    <input id="irregular-only" type="checkbox" />
+                    only irregular verbs
+                  </label>
+                </div>
+              </article>
+
+              <div class="grid-2">
+                <article class="panel">
+                  <h2>Правила проверки</h2>
+                  <ul class="card-list">
+                    <li>Сначала выбирается урок, чтобы задать группу глаголов для тренировки.</li>
+                    <li>Чекбокс <span class="inline-code">only irregular verbs</span> оставляет только глаголы с неправильной второй формой.</li>
+                    <li>Глагол меняется целиком вместе с набором фраз для тренировки.</li>
+                    <li>Проверка принимает полные и сокращенные формы, включая do not / don't и will not / won't.</li>
+                    <li>Можно писать <span class="inline-code">u</span> вместо <span class="inline-code">you</span>.</li>
+                  </ul>
+                </article>
+
+                <article class="panel">
+                  <h2>Индикаторы</h2>
+                  <div class="quiz-indicators" id="quiz-indicators">
+                    <span class="quiz-indicator idle">01</span>
+                    <span class="quiz-indicator idle">02</span>
+                    <span class="quiz-indicator idle">03</span>
+                    <span class="quiz-indicator idle">04</span>
+                    <span class="quiz-indicator idle">05</span>
+                    <span class="quiz-indicator idle">06</span>
+                    <span class="quiz-indicator idle">07</span>
+                    <span class="quiz-indicator idle">08</span>
+                    <span class="quiz-indicator idle">09</span>
+                    <span class="quiz-indicator idle">10</span>
+                  </div>
+                  <p class="quiz-note">После верного ответа тест автоматически переключится на следующий вопрос.</p>
+                </article>
+              </div>
+
+              <article class="panel quiz-panel">
+                <div class="quiz-header">
+                  <div>
+                    <span class="quiz-step" id="quiz-step">Question 1</span>
+                    <h2 id="quiz-prompt">Я люблю тебя.</h2>
+                  </div>
+                  <button class="quiz-secondary-button" type="button" id="quiz-reset">Сбросить тест</button>
+                </div>
+
+                <form class="quiz-form" id="quiz-form" novalidate>
+                  <label class="quiz-label" for="quiz-answer">Введите ответ на английском</label>
+                  <input
+                    id="quiz-answer"
+                    class="quiz-input"
+                    type="text"
+                    name="answer"
+                    autocomplete="off"
+                    placeholder="Например: I love you"
+                  />
+                  <div class="quiz-actions">
+                    <button class="quiz-primary-button" type="submit">Проверить</button>
+                    <button class="quiz-secondary-button" type="button" id="quiz-next">Следующий вопрос</button>
+                  </div>
+                </form>
+
+                <div class="quiz-feedback" id="quiz-feedback">
+                  Выбери глагол и начинай тренировку.
+                </div>
+              </article>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const verbLibrary = {
+          love: {
+            label: "love — любить",
+            lessons: [1],
+            irregular: false,
+            questions: [
+              { prompt: "Я люблю тебя.", answers: ["i love you"] },
+              { prompt: "Он любит ее?", answers: ["does he love her"] },
+              { prompt: "Она не любит меня.", answers: ["she does not love me", "she doesn't love me"] },
+              { prompt: "Мы любили их.", answers: ["we loved them"] },
+              { prompt: "Они не любили нас.", answers: ["they did not love us", "they didn't love us"] },
+              { prompt: "Ты любил это?", answers: ["did you love it"] },
+              { prompt: "Она будет любить его.", answers: ["she will love him"] },
+              { prompt: "Мы не будем любить это.", answers: ["we will not love it", "we won't love it"] },
+              { prompt: "Он любит нас?", answers: ["does he love us"] },
+              { prompt: "Я не люблю их.", answers: ["i do not love them", "i don't love them"] }
+            ]
+          },
+          live: {
+            label: "live — жить",
+            lessons: [1],
+            irregular: false,
+            questions: [
+              { prompt: "Я живу здесь.", answers: ["i live here"] },
+              { prompt: "Он живет в городе?", answers: ["does he live in the city"] },
+              { prompt: "Она не живет здесь.", answers: ["she does not live here", "she doesn't live here"] },
+              { prompt: "Мы жили в Москве.", answers: ["we lived in moscow"] },
+              { prompt: "Они не жили там.", answers: ["they did not live there", "they didn't live there"] },
+              { prompt: "Ты жил здесь?", answers: ["did you live here"] },
+              { prompt: "Она будет жить в Лондоне.", answers: ["she will live in london"] },
+              { prompt: "Мы не будем жить там.", answers: ["we will not live there", "we won't live there"] },
+              { prompt: "Он живет с нами?", answers: ["does he live with us"] },
+              { prompt: "Я не живу с ними.", answers: ["i do not live with them", "i don't live with them"] }
+            ]
+          },
+          work: {
+            label: "work — работать",
+            lessons: [1],
+            irregular: false,
+            questions: [
+              { prompt: "Я работаю здесь.", answers: ["i work here"] },
+              { prompt: "Он работает здесь?", answers: ["does he work here"] },
+              { prompt: "Она не работает сегодня.", answers: ["she does not work today", "she doesn't work today"] },
+              { prompt: "Мы работали вчера.", answers: ["we worked yesterday"] },
+              { prompt: "Они не работали в воскресенье.", answers: ["they did not work on sunday", "they didn't work on sunday"] },
+              { prompt: "Ты работал там?", answers: ["did you work there"] },
+              { prompt: "Она будет работать завтра.", answers: ["she will work tomorrow"] },
+              { prompt: "Мы не будем работать там.", answers: ["we will not work there", "we won't work there"] },
+              { prompt: "Он работает с нами?", answers: ["does he work with us"] },
+              { prompt: "Я не работаю с ними.", answers: ["i do not work with them", "i don't work with them"] }
+            ]
+          },
+          open: {
+            label: "open — открывать",
+            lessons: [1],
+            irregular: false,
+            questions: [
+              { prompt: "Я открываю дверь.", answers: ["i open the door"] },
+              { prompt: "Он открывает окно?", answers: ["does he open the window"] },
+              { prompt: "Она не открывает дверь.", answers: ["she does not open the door", "she doesn't open the door"] },
+              { prompt: "Мы открыли коробку.", answers: ["we opened the box"] },
+              { prompt: "Они не открыли окно.", answers: ["they did not open the window", "they didn't open the window"] },
+              { prompt: "Ты открыл это?", answers: ["did you open it"] },
+              { prompt: "Она откроет дверь.", answers: ["she will open the door"] },
+              { prompt: "Мы не откроем это.", answers: ["we will not open it", "we won't open it"] },
+              { prompt: "Он открывает ворота?", answers: ["does he open the gate"] },
+              { prompt: "Я не открываю коробку.", answers: ["i do not open the box", "i don't open the box"] }
+            ]
+          },
+          close: {
+            label: "close — закрывать",
+            lessons: [1],
+            irregular: false,
+            questions: [
+              { prompt: "Я закрываю дверь.", answers: ["i close the door"] },
+              { prompt: "Он закрывает окно?", answers: ["does he close the window"] },
+              { prompt: "Она не закрывает дверь.", answers: ["she does not close the door", "she doesn't close the door"] },
+              { prompt: "Мы закрыли коробку.", answers: ["we closed the box"] },
+              { prompt: "Они не закрыли окно.", answers: ["they did not close the window", "they didn't close the window"] },
+              { prompt: "Ты закрыл это?", answers: ["did you close it"] },
+              { prompt: "Она закроет дверь.", answers: ["she will close the door"] },
+              { prompt: "Мы не закроем это.", answers: ["we will not close it", "we won't close it"] },
+              { prompt: "Он закрывает ворота?", answers: ["does he close the gate"] },
+              { prompt: "Я не закрываю коробку.", answers: ["i do not close the box", "i don't close the box"] }
+            ]
+          },
+          see: {
+            label: "see — видеть",
+            lessons: [1, 2],
+            irregular: true,
+            questions: [
+              { prompt: "Я вижу тебя.", answers: ["i see you"] },
+              { prompt: "Он видит ее?", answers: ["does he see her"] },
+              { prompt: "Она не видит меня.", answers: ["she does not see me", "she doesn't see me"] },
+              { prompt: "Мы видели их.", answers: ["we saw them"] },
+              { prompt: "Они не видели нас.", answers: ["they did not see us", "they didn't see us"] },
+              { prompt: "Ты видел это?", answers: ["did you see it"] },
+              { prompt: "Она увидит его.", answers: ["she will see him"] },
+              { prompt: "Мы не увидим это.", answers: ["we will not see it", "we won't see it"] },
+              { prompt: "Он видит нас?", answers: ["does he see us"] },
+              { prompt: "Я не вижу их.", answers: ["i do not see them", "i don't see them"] }
+            ]
+          },
+          come: {
+            label: "come — приходить",
+            lessons: [1],
+            irregular: true,
+            questions: [
+              { prompt: "Я прихожу домой.", answers: ["i come home"] },
+              { prompt: "Он приходит сюда?", answers: ["does he come here"] },
+              { prompt: "Она не приходит сегодня.", answers: ["she does not come today", "she doesn't come today"] },
+              { prompt: "Мы пришли вчера.", answers: ["we came yesterday"] },
+              { prompt: "Они не пришли сюда.", answers: ["they did not come here", "they didn't come here"] },
+              { prompt: "Ты пришел один?", answers: ["did you come alone"] },
+              { prompt: "Она придет завтра.", answers: ["she will come tomorrow"] },
+              { prompt: "Мы не придем рано.", answers: ["we will not come early", "we won't come early"] },
+              { prompt: "Он приходит с нами?", answers: ["does he come with us"] },
+              { prompt: "Я не прихожу с ними.", answers: ["i do not come with them", "i don't come with them"] }
+            ]
+          },
+          give: {
+            label: "give — давать",
+            lessons: [1],
+            irregular: true,
+            questions: [
+              { prompt: "Я даю тебе книгу.", answers: ["i give you the book"] },
+              { prompt: "Он дает ей ответ?", answers: ["does he give her the answer"] },
+              { prompt: "Она не дает мне ключ.", answers: ["she does not give me the key", "she doesn't give me the key"] },
+              { prompt: "Мы дали им деньги.", answers: ["we gave them the money"] },
+              { prompt: "Они не дали нам ответ.", answers: ["they did not give us the answer", "they didn't give us the answer"] },
+              { prompt: "Ты дал это ему?", answers: ["did you give it to him"] },
+              { prompt: "Она даст ему книгу.", answers: ["she will give him the book"] },
+              { prompt: "Мы не дадим им ключ.", answers: ["we will not give them the key", "we won't give them the key"] },
+              { prompt: "Он дает нам ответ?", answers: ["does he give us the answer"] },
+              { prompt: "Я не даю им деньги.", answers: ["i do not give them the money", "i don't give them the money"] }
+            ]
+          },
+          know: {
+            label: "know — знать",
+            lessons: [1, 2],
+            irregular: true,
+            questions: [
+              { prompt: "Я знаю тебя.", answers: ["i know you"] },
+              { prompt: "Он знает ее?", answers: ["does he know her"] },
+              { prompt: "Она не знает меня.", answers: ["she does not know me", "she doesn't know me"] },
+              { prompt: "Мы знали их.", answers: ["we knew them"] },
+              { prompt: "Они не знали нас.", answers: ["they did not know us", "they didn't know us"] },
+              { prompt: "Ты знал его?", answers: ["did you know him"] },
+              { prompt: "Она будет знать ответ.", answers: ["she will know the answer"] },
+              { prompt: "Мы не будем знать ответ.", answers: ["we will not know the answer", "we won't know the answer"] },
+              { prompt: "Он знает нас?", answers: ["does he know us"] },
+              { prompt: "Я не знаю их.", answers: ["i do not know them", "i don't know them"] }
+            ]
+          },
+          think: {
+            label: "think — думать",
+            lessons: [1],
+            irregular: true,
+            questions: [
+              { prompt: "Я так думаю.", answers: ["i think so"] },
+              { prompt: "Он так думает?", answers: ["does he think so"] },
+              { prompt: "Она так не думает.", answers: ["she does not think so", "she doesn't think so"] },
+              { prompt: "Мы думали об этом.", answers: ["we thought about it"] },
+              { prompt: "Они не думали о нас.", answers: ["they did not think about us", "they didn't think about us"] },
+              { prompt: "Ты думал об этом?", answers: ["did you think about it"] },
+              { prompt: "Она подумает об этом.", answers: ["she will think about it"] },
+              { prompt: "Мы не будем думать об этом.", answers: ["we will not think about it", "we won't think about it"] },
+              { prompt: "Он думает о нас?", answers: ["does he think about us"] },
+              { prompt: "Я не думаю о них.", answers: ["i do not think about them", "i don't think about them"] }
+            ]
+          },
+          ask: {
+            label: "ask — спрашивать",
+            lessons: [2],
+            irregular: false,
+            questions: [
+              { prompt: "Я спрашиваю тебя.", answers: ["i ask you"] },
+              { prompt: "Он спрашивает ее?", answers: ["does he ask her"] },
+              { prompt: "Она не спрашивает меня.", answers: ["she does not ask me", "she doesn't ask me"] },
+              { prompt: "Мы спросили их.", answers: ["we asked them"] },
+              { prompt: "Они не спросили нас.", answers: ["they did not ask us", "they didn't ask us"] },
+              { prompt: "Ты спросил его?", answers: ["did you ask him"] },
+              { prompt: "Она спросит тебя.", answers: ["she will ask you"] },
+              { prompt: "Мы не спросим их.", answers: ["we will not ask them", "we won't ask them"] },
+              { prompt: "Он спрашивает нас?", answers: ["does he ask us"] },
+              { prompt: "Я не спрашиваю их.", answers: ["i do not ask them", "i don't ask them"] }
+            ]
+          },
+          answer: {
+            label: "answer — отвечать",
+            lessons: [2],
+            irregular: false,
+            questions: [
+              { prompt: "Я отвечаю тебе.", answers: ["i answer you"] },
+              { prompt: "Он отвечает ей?", answers: ["does he answer her"] },
+              { prompt: "Она не отвечает мне.", answers: ["she does not answer me", "she doesn't answer me"] },
+              { prompt: "Мы ответили им.", answers: ["we answered them"] },
+              { prompt: "Они не ответили нам.", answers: ["they did not answer us", "they didn't answer us"] },
+              { prompt: "Ты ответил ему?", answers: ["did you answer him"] },
+              { prompt: "Она ответит тебе.", answers: ["she will answer you"] },
+              { prompt: "Мы не ответим им.", answers: ["we will not answer them", "we won't answer them"] },
+              { prompt: "Он отвечает нам?", answers: ["does he answer us"] },
+              { prompt: "Я не отвечаю им.", answers: ["i do not answer them", "i don't answer them"] }
+            ]
+          },
+          go: {
+            label: "go — идти, ехать",
+            lessons: [2],
+            irregular: true,
+            questions: [
+              { prompt: "Я иду домой.", answers: ["i go home"] },
+              { prompt: "Он идет туда?", answers: ["does he go there"] },
+              { prompt: "Она не идет с нами.", answers: ["she does not go with us", "she doesn't go with us"] },
+              { prompt: "Мы пошли туда.", answers: ["we went there"] },
+              { prompt: "Они не пошли домой.", answers: ["they did not go home", "they didn't go home"] },
+              { prompt: "Ты пошел туда?", answers: ["did you go there"] },
+              { prompt: "Она пойдет с нами.", answers: ["she will go with us"] },
+              { prompt: "Мы не пойдем туда.", answers: ["we will not go there", "we won't go there"] },
+              { prompt: "Он идет к тебе?", answers: ["does he go to you"] },
+              { prompt: "Я не иду с ними.", answers: ["i do not go with them", "i don't go with them"] }
+            ]
+          },
+          help: {
+            label: "help — помогать",
+            lessons: [2],
+            irregular: false,
+            questions: [
+              { prompt: "Я помогаю тебе.", answers: ["i help you"] },
+              { prompt: "Он помогает ей?", answers: ["does he help her"] },
+              { prompt: "Она не помогает мне.", answers: ["she does not help me", "she doesn't help me"] },
+              { prompt: "Мы помогли им.", answers: ["we helped them"] },
+              { prompt: "Они не помогли нам.", answers: ["they did not help us", "they didn't help us"] },
+              { prompt: "Ты помог ему?", answers: ["did you help him"] },
+              { prompt: "Она поможет тебе.", answers: ["she will help you"] },
+              { prompt: "Мы не поможем им.", answers: ["we will not help them", "we won't help them"] },
+              { prompt: "Он помогает нам?", answers: ["does he help us"] },
+              { prompt: "Я не помогаю им.", answers: ["i do not help them", "i don't help them"] }
+            ]
+          },
+          hope: {
+            label: "hope — надеяться",
+            lessons: [2],
+            irregular: false,
+            questions: [
+              { prompt: "Я надеюсь на это.", answers: ["i hope so", "i hope for it"] },
+              { prompt: "Он надеется на это?", answers: ["does he hope so", "does he hope for it"] },
+              { prompt: "Она не надеется на это.", answers: ["she does not hope so", "she doesn't hope so", "she does not hope for it", "she doesn't hope for it"] },
+              { prompt: "Мы надеялись на это.", answers: ["we hoped so", "we hoped for it"] },
+              { prompt: "Они не надеялись на это.", answers: ["they did not hope so", "they didn't hope so", "they did not hope for it", "they didn't hope for it"] },
+              { prompt: "Ты надеялся на это?", answers: ["did you hope so", "did you hope for it"] },
+              { prompt: "Она будет надеяться на это.", answers: ["she will hope so", "she will hope for it"] },
+              { prompt: "Мы не будем надеяться на это.", answers: ["we will not hope so", "we won't hope so", "we will not hope for it", "we won't hope for it"] },
+              { prompt: "Он надеется на нас?", answers: ["does he hope for us"] },
+              { prompt: "Я не надеюсь на них.", answers: ["i do not hope for them", "i don't hope for them"] }
+            ]
+          },
+          speak: {
+            label: "speak — говорить",
+            lessons: [2],
+            irregular: true,
+            questions: [
+              { prompt: "Я говорю с тобой.", answers: ["i speak with you", "i speak to you"] },
+              { prompt: "Он говорит с ней?", answers: ["does he speak with her", "does he speak to her"] },
+              { prompt: "Она не говорит со мной.", answers: ["she does not speak with me", "she doesn't speak with me", "she does not speak to me", "she doesn't speak to me"] },
+              { prompt: "Мы говорили с ними.", answers: ["we spoke with them", "we spoke to them"] },
+              { prompt: "Они не говорили с нами.", answers: ["they did not speak with us", "they didn't speak with us", "they did not speak to us", "they didn't speak to us"] },
+              { prompt: "Ты говорил с ним?", answers: ["did you speak with him", "did you speak to him"] },
+              { prompt: "Она будет говорить с тобой.", answers: ["she will speak with you", "she will speak to you"] },
+              { prompt: "Мы не будем говорить с ними.", answers: ["we will not speak with them", "we won't speak with them", "we will not speak to them", "we won't speak to them"] },
+              { prompt: "Он говорит с нами?", answers: ["does he speak with us", "does he speak to us"] },
+              { prompt: "Я не говорю с ними.", answers: ["i do not speak with them", "i don't speak with them", "i do not speak to them", "i don't speak to them"] }
+            ]
+          },
+          take: {
+            label: "take — брать",
+            lessons: [2],
+            irregular: true,
+            questions: [
+              { prompt: "Я беру это.", answers: ["i take it"] },
+              { prompt: "Он берет это?", answers: ["does he take it"] },
+              { prompt: "Она не берет это.", answers: ["she does not take it", "she doesn't take it"] },
+              { prompt: "Мы взяли это.", answers: ["we took it"] },
+              { prompt: "Они не взяли это.", answers: ["they did not take it", "they didn't take it"] },
+              { prompt: "Ты взял это у него?", answers: ["did you take it from him"] },
+              { prompt: "Она возьмет это.", answers: ["she will take it"] },
+              { prompt: "Мы не возьмем это.", answers: ["we will not take it", "we won't take it"] },
+              { prompt: "Он берет это у нас?", answers: ["does he take it from us"] },
+              { prompt: "Я не беру это у них.", answers: ["i do not take it from them", "i don't take it from them"] }
+            ]
+          },
+          travel: {
+            label: "travel — путешествовать",
+            lessons: [2],
+            irregular: false,
+            questions: [
+              { prompt: "Я путешествую часто.", answers: ["i travel often"] },
+              { prompt: "Он путешествует один?", answers: ["does he travel alone"] },
+              { prompt: "Она не путешествует зимой.", answers: ["she does not travel in winter", "she doesn't travel in winter"] },
+              { prompt: "Мы путешествовали летом.", answers: ["we traveled in summer"] },
+              { prompt: "Они не путешествовали тогда.", answers: ["they did not travel then", "they didn't travel then"] },
+              { prompt: "Ты путешествовал туда?", answers: ["did you travel there"] },
+              { prompt: "Она будет путешествовать с нами.", answers: ["she will travel with us"] },
+              { prompt: "Мы не будем путешествовать туда.", answers: ["we will not travel there", "we won't travel there"] },
+              { prompt: "Он путешествует с ней?", answers: ["does he travel with her"] },
+              { prompt: "Я не путешествую с ними.", answers: ["i do not travel with them", "i don't travel with them"] }
+            ]
+          }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const selectedLesson = params.get("lesson") === "2" ? "2" : "1";
+        const irregularOnly = params.get("irregular") === "1";
+        const selectedVerbKey = getSelectedVerbKey(params.get("verb"), selectedLesson, irregularOnly);
+
+        window.quizConfig = {
+          idleFeedback: "Выбери глагол и начинай тренировку.",
+          questions: verbLibrary[selectedVerbKey].questions
+        };
+
+        function getFilteredVerbKeys(lessonValue, irregularOnlyValue) {
+          return Object.keys(verbLibrary).filter(function (key) {
+            const verb = verbLibrary[key];
+            const inLesson = verb.lessons.indexOf(Number(lessonValue)) !== -1;
+            const irregularMatch = !irregularOnlyValue || verb.irregular;
+            return inLesson && irregularMatch;
+          });
+        }
+
+        function getSelectedVerbKey(requestedVerb, lessonValue, irregularOnlyValue) {
+          const filteredKeys = getFilteredVerbKeys(lessonValue, irregularOnlyValue);
+
+          if (requestedVerb && filteredKeys.indexOf(requestedVerb) !== -1) {
+            return requestedVerb;
+          }
+
+          return filteredKeys[0] || "love";
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+          const select = document.getElementById("verb-select");
+          const lessonSelect = document.getElementById("lesson-select");
+          const irregularCheckbox = document.getElementById("irregular-only");
+
+          if (!select || !lessonSelect || !irregularCheckbox) {
+            return;
+          }
+
+          lessonSelect.value = selectedLesson;
+          irregularCheckbox.checked = irregularOnly;
+
+          function populateVerbSelect() {
+            const filteredKeys = getFilteredVerbKeys(lessonSelect.value, irregularCheckbox.checked);
+            const currentVerb = getSelectedVerbKey(params.get("verb"), lessonSelect.value, irregularCheckbox.checked);
+
+            select.innerHTML = filteredKeys
+              .map(function (key) {
+                return '<option value="' + key + '">' + verbLibrary[key].label + "</option>";
+              })
+              .join("");
+
+            select.value = currentVerb;
+          }
+
+          function applyFilters() {
+            const url = new URL(window.location.href);
+            url.searchParams.set("lesson", lessonSelect.value);
+            url.searchParams.set("irregular", irregularCheckbox.checked ? "1" : "0");
+            url.searchParams.set("verb", select.value);
+            window.location.href = url.toString();
+          }
+
+          populateVerbSelect();
+
+          lessonSelect.addEventListener("change", function () {
+            populateVerbSelect();
+            applyFilters();
+          });
+
+          irregularCheckbox.addEventListener("change", function () {
+            populateVerbSelect();
+            applyFilters();
+          });
+
+          select.addEventListener("change", applyFilters);
+        });
+      })();
+    </script>
+    <script src="../assets/scripts/quiz.js"></script>
+  </body>
+</html>

@@ -77,8 +77,10 @@
       .replace(/\bdoesn't\b/g, "does not")
       .replace(/\bdid't\b/g, "did not")
       .replace(/\bdidn't\b/g, "did not")
+      .replace(/\bwilln't\b/g, "will not")
       .replace(/\bwon't\b/g, "will not")
       .replace(/\bwo't\b/g, "will not")
+      .replace(/\bwon`t\b/g, "will not")
       .replace(/[?.!,]/g, " ")
       .replace(/\s+/g, " ")
       .trim();

@@ -541,6 +541,38 @@
   line-height: 1.6;
 }
 
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.video-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgba(37, 37, 38, 0.92);
+}
+
+.video-card h2 {
+  margin: 0 0 8px;
+  color: var(--text-strong);
+}
+
+.video-card p {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #111111;
+}
+
 .quiz-modal {
   position: fixed;
   inset: 0;
@@ -680,4 +712,106 @@
   .quiz-modal-close {
     width: 100%;
   }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Vocabulary Styles */
+
+.vocabulary-category {
+  margin-bottom: 36px;
+}
+
+.category-header {
+  margin-bottom: 24px;
+}
+
+.category-header h2 {
+  margin: 0 0 8px;
+  color: var(--text-strong);
+  font-size: 1.6rem;
+}
+
+.category-description {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.words-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.word-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(45, 45, 48, 0.96), rgba(37, 37, 38, 0.96));
+  transition: 160ms ease;
+}
+
+.word-card:hover {
+  border-color: rgba(55, 148, 255, 0.3);
+  background: linear-gradient(135deg, rgba(50, 50, 55, 0.98), rgba(42, 42, 45, 0.98));
+  box-shadow: 0 0 16px rgba(55, 148, 255, 0.1);
+}
+
+.word-header {
+  margin-bottom: 14px;
+}
+
+.word-title {
+  margin: 0 0 6px;
+  color: var(--text-strong);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.word-transcription {
+  display: inline-block;
+  color: var(--success);
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+}
+
+.word-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.word-translation {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.word-translation strong {
+  color: var(--text-strong);
+}
+
+.word-example {
+  padding: 12px;
+  border-left: 3px solid var(--accent);
+  background: rgba(55, 148, 255, 0.06);
+  border-radius: 4px;
+}
+
+.example-text {
+  margin: 0 0 6px;
+  color: var(--text-strong);
+  font-size: 0.92rem;
+  font-style: italic;
+}
+
+.example-translation {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.85rem;
 }

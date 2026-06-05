@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "English Workspace",
-    "caption": "Static learning app"
+    "caption": ""
   },
     "items": [
         {
@@ -27,6 +27,12 @@
             "label": "Phrases",
             "href": "/phrases/index.html",
             "description": "Useful expressions"
+        },
+        {
+            "id": "vocabulary",
+            "label": "Vocabulary",
+            "href": "/vocabulary/index.html",
+            "description": "Dictionary of essential words"
         }
     ]
 }

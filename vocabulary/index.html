@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vocabulary • English Workspace</title>
+    <style>
+      body, button, input, textarea, select {
+        font-family: sans-serif;
+      }
+    </style>
+    <link rel="stylesheet" href="../assets/styles/tokens.css" />
+    <link rel="stylesheet" href="../assets/styles/base.css" />
+    <link rel="stylesheet" href="../assets/styles/layout.css" />
+    <link rel="stylesheet" href="../assets/styles/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <strong>English Workspace</strong>
+          </div>
+        </div>
+
+        <nav class="top-navigation" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../lessons/index.html">Lessons</a>
+          <a class="nav-link" href="../tests/index.html">Tests</a>
+          <a class="nav-link" href="../phrases/index.html">Phrases</a>
+          <a class="nav-link is-active" href="./index.html">Vocabulary</a>
+        </nav>
+      </header>
+
+      <div class="workspace">
+        <aside class="lesson-sidebar" aria-label="Vocabulary categories">
+          <p class="sidebar-group-title">Categories</p>
+          <div class="sidebar-list" id="vocabulary-categories"></div>
+        </aside>
+
+        <main class="app-view" tabindex="-1" aria-live="polite">
+          <div class="view-container">
+            <section class="page-hero">
+              <span class="hero-kicker">Vocabulary</span>
+              <h1 class="page-title">Словарь английских слов</h1>
+              <p class="page-subtitle">Основной словарь для повседневного общения</p>
+            </section>
+
+            <section class="vocabulary-content" id="vocabulary-content">
+              <div class="content-stack"></div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="../assets/scripts/app-data.js"></script>
+    <script>
+      // Load vocabulary data
+      let vocabularyData = {};
+
+      async function loadAndRender() {
+        try {
+          const response = await fetch('../assets/data/vocabulary.json');
+          const data = await response.json();
+          vocabularyData = data;
+          renderVocabulary();
+        } catch (error) {
+          console.error('Error loading vocabulary:', error);
+        }
+      }
+
+      function renderVocabulary() {
+        const categories = vocabularyData.categories || [];
+        const sidebar = document.getElementById('vocabulary-categories');
+        const content = document.getElementById('vocabulary-content');
+
+        if (categories.length === 0) {
+          console.error('No categories found');
+          return;
+        }
+
+        // Render sidebar categories
+        sidebar.innerHTML = categories
+          .map(
+            category => `
+          <a class="sidebar-link" href="#category-${category.id}">
+            <span>${category.title}</span>
+            <span class="sidebar-order">${category.words ? category.words.length : 0}</span>
+          </a>
+        `
+          )
+          .join('');
+
+        // Render main content
+        let categoriesHTML = '';
+        for (const category of categories) {
+          const wordsHTML = (category.words || [])
+            .map(
+              word => `
+              <div class="word-card">
+                <div class="word-header">
+                  <h3 class="word-title">${word.word}</h3>
+                  <span class="word-transcription">${word.transcription}</span>
+                </div>
+                <div class="word-body">
+                  <p class="word-translation"><strong>Перевод:</strong> ${word.translation}</p>
+                  <div class="word-example">
+                    <p class="example-text">${word.example}</p>
+                    <p class="example-translation">${word.exampleTranslation}</p>
+                  </div>
+                </div>
+              </div>
+            `
+            )
+            .join('');
+
+          categoriesHTML += `
+          <article class="vocabulary-category" id="category-${category.id}">
+            <header class="category-header">
+              <h2>${category.title}</h2>
+              <p class="category-description">${category.description}</p>
+            </header>
+            
+            <div class="words-grid">
+              ${wordsHTML}
+            </div>
+          </article>
+        `;
+        }
+
+        content.innerHTML = categoriesHTML;
+      }
+
+      // Load vocabulary when page loads
+      document.addEventListener('DOMContentLoaded', loadAndRender);
+    </script>
+  </body>
+</html>

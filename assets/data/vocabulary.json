@@ -1,0 +1,621 @@
+{
+  "sidebarTitle": "Vocabulary",
+  "categories": [
+    {
+      "id": "pronouns",
+      "title": "Pronouns",
+      "description": "Personal and possessive pronouns",
+      "words": [
+        {
+          "word": "I",
+          "transcription": "/aɪ/",
+          "translation": "я",
+          "example": "I am learning English.",
+          "exampleTranslation": "Я учу английский."
+        },
+        {
+          "word": "you",
+          "transcription": "/juː/",
+          "translation": "ты, вы",
+          "example": "You are my friend.",
+          "exampleTranslation": "Ты мой друг."
+        },
+        {
+          "word": "he",
+          "transcription": "/hiː/",
+          "translation": "он",
+          "example": "He works in an office.",
+          "exampleTranslation": "Он работает в офисе."
+        },
+        {
+          "word": "she",
+          "transcription": "/ʃiː/",
+          "translation": "она",
+          "example": "She likes tea.",
+          "exampleTranslation": "Ей нравится чай."
+        },
+        {
+          "word": "it",
+          "transcription": "/ɪt/",
+          "translation": "оно",
+          "example": "It is a beautiful day.",
+          "exampleTranslation": "Это прекрасный день."
+        },
+        {
+          "word": "we",
+          "transcription": "/wiː/",
+          "translation": "мы",
+          "example": "We are friends.",
+          "exampleTranslation": "Мы друзья."
+        },
+        {
+          "word": "they",
+          "transcription": "/ðeɪ/",
+          "translation": "они",
+          "example": "They live in London.",
+          "exampleTranslation": "Они живут в Лондоне."
+        },
+        {
+          "word": "my",
+          "transcription": "/maɪ/",
+          "translation": "мой, моя, мое",
+          "example": "This is my house.",
+          "exampleTranslation": "Это мой дом."
+        },
+        {
+          "word": "your",
+          "transcription": "/jɔːr/",
+          "translation": "твой, ваш",
+          "example": "What is your name?",
+          "exampleTranslation": "Как твое имя?"
+        },
+        {
+          "word": "his",
+          "transcription": "/hɪz/",
+          "translation": "его",
+          "example": "His car is red.",
+          "exampleTranslation": "Его машина красная."
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions",
+      "description": "Common prepositions showing relationships between words",
+      "words": [
+        {
+          "word": "in",
+          "transcription": "/ɪn/",
+          "translation": "в, внутри",
+          "example": "I live in Moscow.",
+          "exampleTranslation": "Я живу в Москве."
+        },
+        {
+          "word": "on",
+          "transcription": "/ɒn/",
+          "translation": "на, на верх",
+          "example": "The book is on the table.",
+          "exampleTranslation": "Книга на столе."
+        },
+        {
+          "word": "at",
+          "transcription": "/æt/",
+          "translation": "у, в (местоположение)",
+          "example": "He is at home.",
+          "exampleTranslation": "Он дома."
+        },
+        {
+          "word": "to",
+          "transcription": "/tuː/",
+          "translation": "к, в, до",
+          "example": "I go to school.",
+          "exampleTranslation": "Я иду в школу."
+        },
+        {
+          "word": "from",
+          "transcription": "/frɒm/",
+          "translation": "из, от",
+          "example": "I come from Russia.",
+          "exampleTranslation": "Я из России."
+        },
+        {
+          "word": "with",
+          "transcription": "/wɪð/",
+          "translation": "с, со",
+          "example": "I go with my friend.",
+          "exampleTranslation": "Я иду с моим другом."
+        },
+        {
+          "word": "without",
+          "transcription": "/wɪðaʊt/",
+          "translation": "без",
+          "example": "I can't do this without help.",
+          "exampleTranslation": "Я не могу это сделать без помощи."
+        },
+        {
+          "word": "by",
+          "transcription": "/baɪ/",
+          "translation": "на, около, у",
+          "example": "I travel by train.",
+          "exampleTranslation": "Я путешествую поездом."
+        },
+        {
+          "word": "for",
+          "transcription": "/fɔːr/",
+          "translation": "для, в течение",
+          "example": "This gift is for you.",
+          "exampleTranslation": "Этот подарок для тебя."
+        },
+        {
+          "word": "between",
+          "transcription": "/bɪˈtwiːn/",
+          "translation": "между",
+          "example": "The park is between the house and the school.",
+          "exampleTranslation": "Парк между домом и школой."
+        }
+      ]
+    },
+    {
+      "id": "regular-verbs",
+      "title": "Regular Verbs",
+      "description": "Verbs that form past tense by adding -ed",
+      "words": [
+        {
+          "word": "walk",
+          "transcription": "/wɔːk/",
+          "translation": "ходить, гулять",
+          "example": "I walked in the park yesterday.",
+          "exampleTranslation": "Я гулял в парке вчера."
+        },
+        {
+          "word": "talk",
+          "transcription": "/tɔːk/",
+          "translation": "говорить, разговаривать",
+          "example": "We talked for hours.",
+          "exampleTranslation": "Мы разговаривали часами."
+        },
+        {
+          "word": "work",
+          "transcription": "/wɜːk/",
+          "translation": "работать",
+          "example": "He worked all day.",
+          "exampleTranslation": "Он работал весь день."
+        },
+        {
+          "word": "play",
+          "transcription": "/pleɪ/",
+          "translation": "играть",
+          "example": "They played football yesterday.",
+          "exampleTranslation": "Они играли в футбол вчера."
+        },
+        {
+          "word": "study",
+          "transcription": "/ˈstʌdi/",
+          "translation": "учиться, изучать",
+          "example": "I studied English last night.",
+          "exampleTranslation": "Я учил английский вчера вечером."
+        },
+        {
+          "word": "watch",
+          "transcription": "/wɒtʃ/",
+          "translation": "смотреть, наблюдать",
+          "example": "We watched a movie.",
+          "exampleTranslation": "Мы смотрели фильм."
+        },
+        {
+          "word": "listen",
+          "transcription": "/ˈlɪsən/",
+          "translation": "слушать",
+          "example": "She listened to music.",
+          "exampleTranslation": "Она слушала музыку."
+        },
+        {
+          "word": "want",
+          "transcription": "/wɒnt/",
+          "translation": "хотеть, желать",
+          "example": "I wanted to go there.",
+          "exampleTranslation": "Я хотел туда пойти."
+        },
+        {
+          "word": "need",
+          "transcription": "/niːd/",
+          "translation": "нуждаться, нужно",
+          "example": "He needed help.",
+          "exampleTranslation": "Ему была нужна помощь."
+        },
+        {
+          "word": "help",
+          "transcription": "/help/",
+          "translation": "помогать",
+          "example": "I helped her with homework.",
+          "exampleTranslation": "Я помог ей с домашней работой."
+        }
+      ]
+    },
+    {
+      "id": "irregular-verbs",
+      "title": "Irregular Verbs",
+      "description": "Verbs that do not follow the regular -ed pattern",
+      "words": [
+        {
+          "word": "go / went / gone",
+          "transcription": "/ɡəʊ/ /went/ /ɡɒn/",
+          "translation": "идти, ехать",
+          "example": "I went to the store yesterday.",
+          "exampleTranslation": "Я пошел в магазин вчера."
+        },
+        {
+          "word": "eat / ate / eaten",
+          "transcription": "/iːt/ /eɪt/ /ˈiːtən/",
+          "translation": "есть",
+          "example": "I ate an apple this morning.",
+          "exampleTranslation": "Я съел яблоко этим утром."
+        },
+        {
+          "word": "see / saw / seen",
+          "transcription": "/siː/ /sɔː/ /siːn/",
+          "translation": "видеть",
+          "example": "I saw a beautiful bird.",
+          "exampleTranslation": "Я видел красивую птицу."
+        },
+        {
+          "word": "give / gave / given",
+          "transcription": "/ɡɪv/ /ɡeɪv/ /ˈɡɪvən/",
+          "translation": "давать",
+          "example": "She gave me a book.",
+          "exampleTranslation": "Она дала мне книгу."
+        },
+        {
+          "word": "take / took / taken",
+          "transcription": "/teɪk/ /tʊk/ /ˈteɪkən/",
+          "translation": "брать, взять",
+          "example": "He took the pen.",
+          "exampleTranslation": "Он взял ручку."
+        },
+        {
+          "word": "come / came / come",
+          "transcription": "/kʌm/ /keɪm/ /kʌm/",
+          "translation": "приходить, приезжать",
+          "example": "They came yesterday.",
+          "exampleTranslation": "Они пришли вчера."
+        },
+        {
+          "word": "make / made / made",
+          "transcription": "/meɪk/ /meɪd/ /meɪd/",
+          "translation": "делать, производить",
+          "example": "I made a cake.",
+          "exampleTranslation": "Я сделал пирог."
+        },
+        {
+          "word": "read / read / read",
+          "transcription": "/riːd/ /red/ /red/",
+          "translation": "читать",
+          "example": "I read a book last week.",
+          "exampleTranslation": "Я читал книгу на прошлой неделе."
+        },
+        {
+          "word": "write / wrote / written",
+          "transcription": "/raɪt/ /rəʊt/ /ˈrɪtən/",
+          "translation": "писать",
+          "example": "She wrote a letter.",
+          "exampleTranslation": "Она написала письмо."
+        },
+        {
+          "word": "put / put / put",
+          "transcription": "/pʊt/ /pʊt/ /pʊt/",
+          "translation": "класть, ставить",
+          "example": "I put the book on the table.",
+          "exampleTranslation": "Я положил книгу на стол."
+        }
+      ]
+    },
+    {
+      "id": "dates-time",
+      "title": "Dates and Time",
+      "description": "Words and expressions for time and dates",
+      "words": [
+        {
+          "word": "Monday",
+          "transcription": "/ˈmʌndeɪ/",
+          "translation": "понедельник",
+          "example": "My classes start on Monday.",
+          "exampleTranslation": "Мои занятия начинаются в понедельник."
+        },
+        {
+          "word": "year",
+          "transcription": "/jɪr/",
+          "translation": "год",
+          "example": "I was born in 2000.",
+          "exampleTranslation": "Я родился в 2000 году."
+        },
+        {
+          "word": "month",
+          "transcription": "/mʌnθ/",
+          "translation": "месяц",
+          "example": "August is a summer month.",
+          "exampleTranslation": "Август - летний месяц."
+        },
+        {
+          "word": "week",
+          "transcription": "/wiːk/",
+          "translation": "неделя",
+          "example": "I work five days a week.",
+          "exampleTranslation": "Я работаю пять дней в неделю."
+        },
+        {
+          "word": "day",
+          "transcription": "/deɪ/",
+          "translation": "день",
+          "example": "Every day I go to work.",
+          "exampleTranslation": "Каждый день я хожу на работу."
+        },
+        {
+          "word": "hour",
+          "transcription": "/ˈaʊər/",
+          "translation": "час",
+          "example": "The meeting is one hour long.",
+          "exampleTranslation": "Встреча длится один час."
+        },
+        {
+          "word": "minute",
+          "transcription": "/ˈmɪnɪt/",
+          "translation": "минута",
+          "example": "Wait a minute, please.",
+          "exampleTranslation": "Подожди минуту, пожалуйста."
+        },
+        {
+          "word": "second",
+          "transcription": "/ˈsekənd/",
+          "translation": "секунда",
+          "example": "This will take only a second.",
+          "exampleTranslation": "Это займет только секунду."
+        },
+        {
+          "word": "morning",
+          "transcription": "/ˈmɔːrnɪŋ/",
+          "translation": "утро, утром",
+          "example": "I go to work in the morning.",
+          "exampleTranslation": "Я хожу на работу утром."
+        },
+        {
+          "word": "night",
+          "transcription": "/naɪt/",
+          "translation": "ночь, ночью",
+          "example": "I sleep at night.",
+          "exampleTranslation": "Я сплю ночью."
+        }
+      ]
+    },
+    {
+      "id": "basic-verbs",
+      "title": "Basic Verbs",
+      "description": "Essential verbs for everyday communication",
+      "words": [
+        {
+          "word": "be",
+          "transcription": "/biː/",
+          "translation": "быть, являться",
+          "example": "I am a student.",
+          "exampleTranslation": "Я студент."
+        },
+        {
+          "word": "have",
+          "transcription": "/hæv/",
+          "translation": "иметь, владеть",
+          "example": "I have a dog.",
+          "exampleTranslation": "У меня есть собака."
+        },
+        {
+          "word": "do",
+          "transcription": "/duː/",
+          "translation": "делать, выполнять",
+          "example": "What do you do?",
+          "exampleTranslation": "Чем ты занимаешься?"
+        },
+        {
+          "word": "go",
+          "transcription": "/ɡəʊ/",
+          "translation": "идти, ехать",
+          "example": "I go to school.",
+          "exampleTranslation": "Я иду в школу."
+        },
+        {
+          "word": "make",
+          "transcription": "/meɪk/",
+          "translation": "делать, производить",
+          "example": "She makes coffee.",
+          "exampleTranslation": "Она делает кофе."
+        },
+        {
+          "word": "come",
+          "transcription": "/kʌm/",
+          "translation": "приходить, приезжать",
+          "example": "He comes home at 6 PM.",
+          "exampleTranslation": "Он приходит домой в 6 часов вечера."
+        },
+        {
+          "word": "work",
+          "transcription": "/wɜːk/",
+          "translation": "работать",
+          "example": "I work in an office.",
+          "exampleTranslation": "Я работаю в офисе."
+        },
+        {
+          "word": "say",
+          "transcription": "/seɪ/",
+          "translation": "говорить, сказать",
+          "example": "What do you say?",
+          "exampleTranslation": "Что ты говоришь?"
+        },
+        {
+          "word": "know",
+          "transcription": "/nəʊ/",
+          "translation": "знать",
+          "example": "I know English.",
+          "exampleTranslation": "Я знаю английский."
+        },
+        {
+          "word": "like",
+          "transcription": "/laɪk/",
+          "translation": "нравиться, любить",
+          "example": "I like tea.",
+          "exampleTranslation": "Мне нравится чай."
+        }
+      ]
+    },
+    {
+      "id": "common-nouns",
+      "title": "Common Nouns",
+      "description": "Everyday words for people, places, and things",
+      "words": [
+        {
+          "word": "person",
+          "transcription": "/ˈpɜːsən/",
+          "translation": "человек, личность",
+          "example": "He is a nice person.",
+          "exampleTranslation": "Он хороший человек."
+        },
+        {
+          "word": "day",
+          "transcription": "/deɪ/",
+          "translation": "день",
+          "example": "I work every day.",
+          "exampleTranslation": "Я работаю каждый день."
+        },
+        {
+          "word": "time",
+          "transcription": "/taɪm/",
+          "translation": "время",
+          "example": "What time is it?",
+          "exampleTranslation": "Который час?"
+        },
+        {
+          "word": "man",
+          "transcription": "/mæn/",
+          "translation": "мужчина, человек",
+          "example": "A man is standing here.",
+          "exampleTranslation": "Здесь стоит мужчина."
+        },
+        {
+          "word": "woman",
+          "transcription": "/ˈwʊmən/",
+          "translation": "женщина",
+          "example": "The woman is beautiful.",
+          "exampleTranslation": "Женщина красивая."
+        },
+        {
+          "word": "child",
+          "transcription": "/tʃaɪld/",
+          "translation": "ребенок",
+          "example": "The child plays in the park.",
+          "exampleTranslation": "Ребенок играет в парке."
+        },
+        {
+          "word": "house",
+          "transcription": "/haʊs/",
+          "translation": "дом",
+          "example": "I live in a house.",
+          "exampleTranslation": "Я живу в доме."
+        },
+        {
+          "word": "school",
+          "transcription": "/skuːl/",
+          "translation": "школа",
+          "example": "I go to school.",
+          "exampleTranslation": "Я хожу в школу."
+        },
+        {
+          "word": "family",
+          "transcription": "/ˈfæməli/",
+          "translation": "семья",
+          "example": "My family is large.",
+          "exampleTranslation": "Моя семья большая."
+        },
+        {
+          "word": "friend",
+          "transcription": "/frend/",
+          "translation": "друг",
+          "example": "He is my best friend.",
+          "exampleTranslation": "Он мой лучший друг."
+        }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Adjectives",
+      "description": "Words to describe people, places, and things",
+      "words": [
+        {
+          "word": "good",
+          "transcription": "/ɡʊd/",
+          "translation": "хороший, хорошо",
+          "example": "This is a good book.",
+          "exampleTranslation": "Это хорошая книга."
+        },
+        {
+          "word": "bad",
+          "transcription": "/bæd/",
+          "translation": "плохой, плохо",
+          "example": "The weather is bad.",
+          "exampleTranslation": "Погода плохая."
+        },
+        {
+          "word": "big",
+          "transcription": "/bɪɡ/",
+          "translation": "большой",
+          "example": "This is a big city.",
+          "exampleTranslation": "Это большой город."
+        },
+        {
+          "word": "small",
+          "transcription": "/smɔːl/",
+          "translation": "маленький, небольшой",
+          "example": "I have a small dog.",
+          "exampleTranslation": "У меня маленькая собака."
+        },
+        {
+          "word": "new",
+          "transcription": "/njuː/",
+          "translation": "новый",
+          "example": "I bought a new car.",
+          "exampleTranslation": "Я купил новую машину."
+        },
+        {
+          "word": "old",
+          "transcription": "/əʊld/",
+          "translation": "старый",
+          "example": "This is an old house.",
+          "exampleTranslation": "Это старый дом."
+        },
+        {
+          "word": "beautiful",
+          "transcription": "/ˈbjuːtɪfl/",
+          "translation": "красивый, прекрасный",
+          "example": "She is beautiful.",
+          "exampleTranslation": "Она красивая."
+        },
+        {
+          "word": "happy",
+          "transcription": "/ˈhæpi/",
+          "translation": "счастливый, веселый",
+          "example": "I am happy.",
+          "exampleTranslation": "Я счастлив."
+        },
+        {
+          "word": "sad",
+          "transcription": "/sæd/",
+          "translation": "грустный, печальный",
+          "example": "He is sad.",
+          "exampleTranslation": "Он грустный."
+        },
+        {
+          "word": "fast",
+          "transcription": "/fɑːst/",
+          "translation": "быстрый, быстро",
+          "example": "This car is fast.",
+          "exampleTranslation": "Эта машина быстрая."
+        }
+      ]
+    }
+  ]
+}
